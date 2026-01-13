@@ -1,0 +1,144 @@
+.img1{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(255, 161, 233);
+  border-image: none;
+}
+
+.fondo{
+    width: 100vw;
+  height: 100vh;
+  background-image: url("../img/fondo.JPG");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.texto {
+  background: rgba(0, 0, 0, 0.55); 
+  color: white;
+  max-width: 900px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+
+
+.texto h1 {
+    
+  margin-bottom: 10px;
+}
+
+.texto h2 {
+  margin-bottom: 20px; }
+
+ 
+.nav :hover {
+     display: inline-block;
+  color: rgb(245, 130, 197);
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+  .nav{
+    text-align: center;
+  background-color: #f796dfda;
+  
+  }
+
+ .ig :hover {
+    display: inline-block;
+  color: rgb(245, 130, 197);
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.3s ease, color 0.3s ease;
+  
+}
+
+body{
+    background: linear-gradient(180deg, #ffb6d5, #ffd6e8);
+}
+
+  .ig{
+    text-align: center;
+  background-color: #f796dfda;}
+
+  .texto2{
+
+  background-color: rgba(235, 168, 202, 0.565);
+  color: rgb(6, 6, 6);
+  text-align: center;
+  }
+ 
+
+.galeria {
+  column-count: 3;       
+  column-gap: 20px;
+  padding: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  break-inside: avoid;   
+}
+
+.galeria img {
+  transition: transform 0.2s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.07);
+}
+
+.final {
+  text-align: center;
+  font-size: 20px;
+  margin: 40px 0;
+  font-style: italic;
+}
+
+.secreto {
+  opacity: 0.4;
+  text-align: center;
+  transition: opacity 0.5s;
+}
+
+.secreto:hover {
+  opacity: 3;
+}
+
+  @media (max-width: 768px) {
+  .galeria {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .galeria {
+    column-count: 1;
+  }
+}
